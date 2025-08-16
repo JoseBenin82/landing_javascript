@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julius Mentor | Portafolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="#">
+      <img src="imagenes/IMG_20240228_205909.jpg" alt="Logo personal" class="logo">
+    </a>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#cv">CV</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <a href="#">Sign In</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>¡Bienvenido a mi portafolio personal!</h1>
+      <img src="imagenes/IMG_20240228_205909.jpg" alt="Mi presentación" class="presentacion">
+      <p>
+        Soy estudiante de Ingeniería en Sistemas Computacionales. Aquí comparto mis proyectos, prácticas de programación y recursos útiles para aprender.
+      </p>
+    </section>
+
+    <section class="contacto">
+      <h2>Contáctame</h2>
+      <form id="contactForm">
+        <input type="email" id="email" placeholder="Tu correo electrónico" required>
+        <button type="submit">Enviar</button>
+        <p id="formMessage"></p>
+      </form>
+    </section>
+  </main>
+
+  <button id="scrollToTop">↑</button>
+
+  <footer>
+    <p>&copy; 2025 Julius Mentor. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
